@@ -1,28 +1,54 @@
 {
- "version": "2.0.0",
+ "version": "3.0.0",
  "files": [
   {
    "name": "continuous_texture.py",
-   "size": 56389,
-   "sha256": "099c64da2758df3ef5e0921760fb364e1a5ce0dda02c5ca84a33b53a3cd721ba"
+   "size": 72946,
+   "sha256": "314605ff9e71a7536b8624c543d10ca8f545f517258cdedfd0ada0899f93faa9"
   },
   {
    "name": "ct_print.py",
-   "size": 28475,
-   "sha256": "544b081781cf8cb71604d00921ab504b1fb5409b150843f29776156b62bd1afa"
+   "size": 29178,
+   "sha256": "eff58cc2f09f38d90b79ef7ad07f8dc05231175aca90db0524a648d103b50c76"
   },
   {
    "name": "ct_update.py",
-   "size": 11276,
-   "sha256": "ee56ba92312c3118cf1e46fc7bd139f65c378c9d249cd3ef6d0fdfa7f6fc32f6"
+   "size": 11305,
+   "sha256": "fc4a96d432a055607ac37565165b2fbedea6bd2790533166feda569644d3dc72"
   },
   {
    "name": "ct_loader.py",
    "size": 4132,
    "sha256": "418b88d9a4d08d4d0f982ce5379bf6ecefd80f0c461d3cb29a45ded0343c96c2"
+  },
+  {
+   "name": "ct_assets.py",
+   "size": 85792,
+   "sha256": "68937cda25ac932073b352bbf516d481b23a3993bbbd880a410e874c52a49d51"
+  },
+  {
+   "name": "ct_ui.py",
+   "size": 14467,
+   "sha256": "1192fac23c054ce97a11138896e81ab7ff4d0232a3388ddcbd45e56f79affa38"
+  },
+  {
+   "name": "ct_report.py",
+   "size": 7542,
+   "sha256": "d31e09aa0d0f46175ed4d0aed7091924393de9b43d431bb2ab3d4800ef6f2b88"
   }
  ],
  "history": [
+  {
+   "version": "3.0.0",
+   "date": "2026-12-19",
+   "notes": [
+    "New window in the Charstin style.",
+    "Live layout view: drag the image with the mouse, wheel to scale, Ctrl + wheel to rotate.",
+    "Face list with pictures. Choose which faces to export, click one to see it big with its size.",
+    "PDF print report and cut-line DXF with every export.",
+    "Presets for position and print settings. Project name for the folder and the PDF."
+   ]
+  },
   {
    "version": "2.0.0",
    "date": "2026-12-19",
