@@ -1,0 +1,37 @@
+{
+ "version": "2.0.0",
+ "files": [
+  {
+   "name": "continuous_texture.py",
+   "size": 56389,
+   "sha256": "099c64da2758df3ef5e0921760fb364e1a5ce0dda02c5ca84a33b53a3cd721ba"
+  },
+  {
+   "name": "ct_print.py",
+   "size": 28475,
+   "sha256": "544b081781cf8cb71604d00921ab504b1fb5409b150843f29776156b62bd1afa"
+  },
+  {
+   "name": "ct_update.py",
+   "size": 11276,
+   "sha256": "ee56ba92312c3118cf1e46fc7bd139f65c378c9d249cd3ef6d0fdfa7f6fc32f6"
+  },
+  {
+   "name": "ct_loader.py",
+   "size": 4132,
+   "sha256": "418b88d9a4d08d4d0f982ce5379bf6ecefd80f0c461d3cb29a45ded0343c96c2"
+  }
+ ],
+ "history": [
+  {
+   "version": "2.0.0",
+   "date": "2026-12-19",
+   "notes": [
+    "New: PRINT EXPORT. Every face as a true-size image for UV printing.",
+    "New: SOFTWARE UPDATE. New versions arrive by themselves.",
+    "The window remembers your settings.",
+    "Better: exact pattern position where the inside curve starts."
+   ]
+  }
+ ]
+}
